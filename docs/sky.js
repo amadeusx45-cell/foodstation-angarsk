@@ -10,6 +10,37 @@
   const stars = Array.from({length: 360}, () => ({
     x: rand(), y: rand() * period, r: .35 + rand() ** 3 * .8, phase: rand() * 6.28
   }));
+  // Twelve meteors take turns appearing once per second.
+  const meteors = Array.from({length: 12}, (_, i) => ({
+    delay: i, x: rand(), drift: .16 + rand() * .19, size: .75 + rand() * .45
+  }));
+  function drawMeteors(t) {
+    if (reduced.matches) return;
+    for (let i = 0; i < meteors.length; i++) {
+      const m = meteors[i];
+      const age = ((t - m.delay) % 12 + 12) % 12;
+      if (age > 2.7) continue;
+      const p = age / 2.7;
+      const cycle = Math.floor((t - m.delay) / 12);
+      const x0 = ((m.x + cycle * .381966) % 1 + 1) % 1;
+      const x = x0 * (width + height * m.drift) - height * m.drift * p;
+      const y = -45 + p * (height + 90);
+      const tail = (width < 600 ? 48 : 75) * m.size;
+      const alpha = Math.min(1, p * 7, (1 - p) * 6) * .82;
+      const tx = x + tail * .48, ty = y - tail;
+      const glow = ctx.createLinearGradient(tx, ty, x, y);
+      glow.addColorStop(0, 'rgba(120,170,255,0)');
+      glow.addColorStop(.65, 'rgba(151,195,255,' + alpha * .45 + ')');
+      glow.addColorStop(1, 'rgba(255,245,209,' + alpha + ')');
+      ctx.strokeStyle = glow; ctx.lineWidth = 2 * m.size;
+      ctx.beginPath(); ctx.moveTo(tx, ty); ctx.lineTo(x, y); ctx.stroke();
+      ctx.save();
+      ctx.shadowColor = '#a6caff'; ctx.shadowBlur = 12 * m.size;
+      ctx.fillStyle = 'rgba(255,248,220,' + alpha + ')';
+      ctx.beginPath(); ctx.arc(x, y, 2 * m.size, 0, Math.PI * 2); ctx.fill();
+      ctx.restore();
+    }
+  }
   function resize() {
     width = innerWidth; height = innerHeight;
     const dpr = Math.min(devicePixelRatio || 1, 2);
@@ -29,6 +60,7 @@
       ctx.fillStyle = 'rgba(220,230,255,' + alpha + ')';
       ctx.beginPath(); ctx.arc(x, y, s.r, 0, Math.PI * 2); ctx.fill();
     }
+    drawMeteors(t);
   }
   function tick(time) {
     if (time - last > 50) { draw(time); last = time; }
