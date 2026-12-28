@@ -6,5 +6,6 @@ __pycache__/
 .env
 .env.*
 !.env.example
+output/imagegen/
 assets/food/menu-*.jpg
 assets/food/gallery-*.jpg
