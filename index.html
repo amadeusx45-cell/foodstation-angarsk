@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101110">
+  <meta name="description" content="Фудстанция в Ангарске. Бургеры, шаурма, хот-доги и горячие закуски. Меню и заказ на самовывоз или доставку.">
+  <title>Фудстанция — вкус за пределами Земли</title>
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+  <script src="/sky.js" defer></script>
+</head>
+<body>
+  <canvas class="starfield" id="starfield" aria-hidden="true"></canvas>
+  <a class="skip" href="#menu">Перейти к меню</a>
+  <header class="header">
+    <div class="nav wrap">
+      <a class="brand" href="#top" aria-label="Фудстанция, на главную">
+        <svg class="brandmark" viewBox="0 0 52 52" aria-hidden="true"><path d="M26 2 50 26 26 50 2 26Z" fill="#ffc632"/><path d="M12 25c1-8 7-13 14-13s13 5 14 13ZM12 29h28v4H12zM15 36h22c-2 5-6 7-11 7s-9-2-11-7" fill="#151512"/><path d="m15 26 7 3 6-3 7 3 5-3" fill="none" stroke="#151512" stroke-width="2"/></svg>
+        <span>ФУД<span class="gold">СТАНЦИЯ</span><small>Уличная кухня · Ангарск</small></span>
+      </a>
+      <nav class="links" aria-label="Основная навигация">
+        <a href="#menu">Меню</a><a href="#gallery">Галерея</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a>
+      </nav>
+      <button class="cart-button raised" id="open-cart" type="button" aria-label="Открыть корзину">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h3l2 11h11l2-8H7M10 20h.01M18 20h.01"/></svg>
+        <span>Корзина</span><b id="cart-count">0</b>
+      </button>
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-inner wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><i></i> ФУДСТАНЦИЯ · АНГАРСК</div>
+          <h1>Вкус за пределами <span>Земли</span></h1>
+          <p>Сочные бургеры, горячая шаурма и любимый стритфуд. Загляни на нашу станцию за ярким вкусом.</p>
+          <div class="hero-actions">
+            <a href="#menu" class="primary raised">Посмотреть меню <span aria-hidden="true">↗</span></a>
+            <button type="button" class="secondary raised" id="hero-order">Заказать <span aria-hidden="true">→</span></button>
+          </div>
+          <div class="hero-location"><span aria-hidden="true">⌖</span> Ангарск, 72-й квартал, 20</div>
+        </div>
+        <div class="hero-art" aria-label="Фотография гамбургера">
+          <div class="burger-hover">
+              <img class="hero-burger-photo" src="/assets/food/burger-cutout-bright.png" alt="Гамбургер с котлетой и салатом" fetchpriority="high">
+          </div>
+          <div class="art-caption"><i></i> ГАМБУРГЕР <span> / 01</span></div>
+        </div>
+      </div>
+    </section>
+    <div class="ticker" aria-label="Горячие бургеры, свежая шаурма, твой космический вкус">
+      <div class="ticker-track" aria-hidden="true">
+        <div>ГОРЯЧИЕ БУРГЕРЫ <b>✦</b> СВЕЖАЯ ШАУРМА <b>✦</b> ТВОЙ КОСМИЧЕСКИЙ ВКУС <b>✦</b> ЗАКАЗЫВАЙ ПРЯМО СЕЙЧАС <b>✦</b></div>
+        <div>ГОРЯЧИЕ БУРГЕРЫ <b>✦</b> СВЕЖАЯ ШАУРМА <b>✦</b> ТВОЙ КОСМИЧЕСКИЙ ВКУС <b>✦</b> ЗАКАЗЫВАЙ ПРЯМО СЕЙЧАС <b>✦</b></div>
+      </div>
+    </div>
+    <section class="section wrap" id="menu">
+      <div class="section-heading"><div><div class="eyebrow"><i></i> КАТАЛОГ</div><h2>Наше меню<span class="gold">.</span></h2></div><p>Выбирай категорию и добавляй<br class="desktop"> любимые блюда в корзину.</p></div>
+      <div id="categories" class="categories" aria-label="Категории меню"></div>
+      <div id="products" class="products" aria-live="polite"></div>
+    <p class="note">Фотографии в карточках показывают пример подачи.</p>
+    </section>
+    <section class="section alternate" id="gallery"><div class="wrap">
+      <div class="eyebrow"><i></i> ФОТО</div><h2>Галерея<span class="gold">.</span></h2>
+      <p class="muted">Блюда и Фудстанция. Нажмите на снимок, чтобы открыть его отдельно.</p>
+      <div id="gallery-grid" class="gallery-grid"></div>
+    </div></section>
+    <section class="section wrap" id="reviews">
+      <div class="eyebrow"><i></i> ОБРАТНАЯ СВЯЗЬ</div><h2>Отзывы<span class="gold">.</span></h2>
+      <div class="reviews-layout"><div id="review-list" class="review-list"><p class="muted">Пока нет отзывов. Поделитесь первым впечатлением.</p></div>
+      <form id="review-form" class="panel">
+        <h3>Оставить отзыв</h3>
+        <label>Ваше имя<input name="name" required maxlength="60" autocomplete="given-name"></label>
+        <label>Оценка<select name="rating"><option value="5">5 — отлично</option><option value="4">4 — хорошо</option><option value="3">3 — нормально</option><option value="2">2 — плохо</option><option value="1">1 — очень плохо</option></select></label>
+        <label>Отзыв<textarea name="text" required maxlength="1000" rows="3"></textarea></label>
+        <button class="primary raised" type="submit">Опубликовать</button><p class="status" id="review-status" role="status"></p>
+      </form></div>
+    </section>
+    <section class="section alternate" id="contacts"><div class="wrap">
+      <div class="eyebrow"><i></i> НА СВЯЗИ</div><h2>Контакты<span class="gold">.</span></h2>
+      <div class="contacts-layout"><div class="panel">
+        <h3>Фудстанция</h3><p>Ангарск, 72-й квартал, 20</p><p><a href="tel:+79149166011">+7 914 916 60 11</a></p>
+        <p class="muted">На вывеске указано время работы 11:00–21:00 ежедневно. Уточняйте по телефону.</p>
+        <a class="primary raised" href="tel:+79149166011">Позвонить</a>
+      </div><div class="map-panel"><iframe title="Карта района Фудстанции в Ангарске" loading="lazy" src="https://maps.google.com/maps?q=Ангарск%2C%2072-й%20квартал%2C%2020&amp;z=15&amp;output=embed"></iframe><a class="map-link" href="https://yandex.ru/maps/?text=Ангарск%2C%2072-й%20квартал%2C%2020" target="_blank" rel="noopener">Открыть карту ↗</a></div></div>
+    </div></section>
+  </main>
+  <footer class="footer"><div class="wrap"><a class="footer-brand" href="#top">ФУД<span class="gold">СТАНЦИЯ</span></a><span>Ангарск · Уличная кухня</span><a href="#top">Наверх ↑</a><button class="text-btn" id="open-credits">Источники фото</button></div></footer>
+  <dialog id="cart-dialog" class="drawer">
+    <div class="drawer-head"><h2>Корзина<span class="gold">.</span></h2><button class="icon-btn" id="close-cart" aria-label="Закрыть корзину">×</button></div>
+    <div id="cart-items"></div>
+    <div class="cart-total"><span>Итого</span><strong id="total">0 ₽</strong></div>
+    <button class="text-btn" id="clear-cart" type="button">Очистить корзину</button>
+    <form id="order-form" class="order-form">
+      <h3>Оформление заказа</h3>
+      <label>Имя<input name="name" required maxlength="60" autocomplete="name"></label>
+      <label>Телефон<input name="phone" type="tel" required maxlength="30" autocomplete="tel" placeholder="+7"></label>
+      <label>Получение<select name="method"><option value="pickup">Самовывоз</option><option value="delivery">Доставка</option></select></label>
+      <label id="address-label" hidden>Адрес доставки<input name="address" maxlength="200" autocomplete="street-address"></label>
+      <label>Комментарий<textarea name="comment" rows="3" maxlength="1000"></textarea></label>
+      <button class="primary raised" id="submit-order" type="submit">Отправить заказ</button>
+      <p class="status" id="order-status" role="status"></p>
+    </form>
+  </dialog>
+  <dialog id="lightbox" class="lightbox"><button class="icon-btn" id="close-lightbox" aria-label="Закрыть фото">×</button><img id="lightbox-img" alt=""><p id="lightbox-caption"></p></dialog>
+  <dialog id="credits-dialog" class="credits-dialog"><div class="drawer-head"><h2>Источники фото</h2><button class="icon-btn" id="close-credits" aria-label="Закрыть">×</button></div><p class="muted">Фотографии блюд используются как иллюстрации. В карточках применяется кадрирование.</p><div id="credits-list"></div></dialog>
+</body>
+</html>

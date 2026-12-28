@@ -1,0 +1,946 @@
+[
+  {
+    "name": "Бургеры",
+    "items": [
+      {
+        "id": 1,
+        "name": "Гамбургер",
+        "price": 360,
+        "portion": "280 г",
+        "description": "Котлета из мраморной говядины, лист салата, маринованный огурчик, помидор, лук, томатный и горчичный соусы.",
+        "image": "dish-01",
+        "category": "Бургеры",
+        "weight": "280 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-01"
+      },
+      {
+        "id": 2,
+        "name": "Чизбургер",
+        "price": 390,
+        "portion": "300 г",
+        "description": "Гамбургер и сыр.",
+        "image": "dish-02",
+        "category": "Бургеры",
+        "weight": "300 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-02"
+      },
+      {
+        "id": 3,
+        "name": "Мексика",
+        "price": 400,
+        "portion": "320 г",
+        "description": "Котлета из мраморной говядины, лист салата, маринованный огурчик, помидор, лук, перец халапеньо, соусы сальса и горчичный.",
+        "image": "dish-03",
+        "category": "Бургеры",
+        "weight": "320 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-03"
+      },
+      {
+        "id": 4,
+        "name": "Техас",
+        "price": 420,
+        "portion": "330 г",
+        "description": "Котлета из мраморной говядины, лист салата, маринованный огурчик, помидор, жареный лук, бекон, соусы барбекю и горчичный.",
+        "image": "dish-04",
+        "category": "Бургеры",
+        "weight": "330 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-04"
+      },
+      {
+        "id": 5,
+        "name": "Бургер с курицей",
+        "price": 320,
+        "portion": "300 г",
+        "description": "Куриные стрипсы, лист салата, свежий огурец, помидор, лук, чесночный соус.",
+        "image": "dish-05",
+        "category": "Бургеры",
+        "weight": "300 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-05"
+      }
+    ]
+  },
+  {
+    "name": "Шаурма",
+    "items": [
+      {
+        "id": 6,
+        "name": "Классическая",
+        "price": 260,
+        "portion": "370 г",
+        "description": "Бедро курицы, капуста, помидор, свежий огурец, чесночный соус.",
+        "image": "dish-06",
+        "category": "Шаурма",
+        "weight": "370 г",
+        "availability": true,
+        "variants": [
+          {
+            "id": 6,
+            "label": "M",
+            "price": 260,
+            "weight": "370 г"
+          },
+          {
+            "id": 7,
+            "label": "L",
+            "price": 300,
+            "weight": "420 г"
+          }
+        ],
+        "referenceImage": "menu-06"
+      },
+      {
+        "id": 8,
+        "name": "Сырная",
+        "price": 315,
+        "portion": "340 г",
+        "description": "Бедро курицы, сыр, помидор, маринованный огурчик, чесночный и томатный соусы.",
+        "image": "dish-08",
+        "category": "Шаурма",
+        "weight": "340 г",
+        "availability": true,
+        "variants": [
+          {
+            "id": 8,
+            "label": "M",
+            "price": 315,
+            "weight": "340 г"
+          },
+          {
+            "id": 9,
+            "label": "L",
+            "price": 360,
+            "weight": "390 г"
+          }
+        ],
+        "referenceImage": "menu-08"
+      },
+      {
+        "id": 10,
+        "name": "Овощная",
+        "price": 180,
+        "portion": "300 г",
+        "description": "Капуста, помидор, свежий огурчик, чесночный соус.",
+        "image": null,
+        "category": "Шаурма",
+        "weight": "300 г",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 11,
+        "name": "Сырная без мяса",
+        "price": 200,
+        "portion": "300 г",
+        "description": "Сыр, помидор, маринованный огурчик, томатный и чесночный соусы.",
+        "image": null,
+        "category": "Шаурма",
+        "weight": "300 г",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 12,
+        "name": "Классическая пряная",
+        "price": 260,
+        "portion": "370 г",
+        "description": "Бедро курицы, капуста, помидор, лук, маринованный огурчик, пряный соус.",
+        "image": "dish-12",
+        "category": "Шаурма",
+        "weight": "370 г",
+        "availability": true,
+        "variants": [
+          {
+            "id": 12,
+            "label": "M",
+            "price": 260,
+            "weight": "370 г"
+          },
+          {
+            "id": 13,
+            "label": "L",
+            "price": 300,
+            "weight": "420 г"
+          }
+        ],
+        "referenceImage": "menu-12"
+      },
+      {
+        "id": 14,
+        "name": "Сырная пряная",
+        "price": 315,
+        "portion": "340 г",
+        "description": "Бедро курицы, капуста, помидор, лук, маринованный огурчик, пряный соус.",
+        "image": "dish-14",
+        "category": "Шаурма",
+        "weight": "340 г",
+        "availability": true,
+        "variants": [
+          {
+            "id": 14,
+            "label": "M",
+            "price": 315,
+            "weight": "340 г"
+          },
+          {
+            "id": 15,
+            "label": "L",
+            "price": 360,
+            "weight": "390 г"
+          }
+        ],
+        "referenceImage": "menu-14"
+      },
+      {
+        "id": 16,
+        "name": "Биф ролл",
+        "price": 380,
+        "portion": "350 г",
+        "description": "Котлета из мраморной говядины, помидор, лист салата, маринованный огурчик, лук фри, чесночный и барбекю соусы.",
+        "image": "dish-16",
+        "category": "Шаурма",
+        "weight": "350 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-16"
+      },
+      {
+        "id": 17,
+        "name": "Шаурма с картофелем фри",
+        "price": 340,
+        "portion": "380 г",
+        "description": "Бедро курицы, сыр, помидор, маринованный огурчик, картофель фри, чесночный соус.",
+        "image": "dish-17",
+        "category": "Шаурма",
+        "weight": "380 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-17"
+      }
+    ]
+  },
+  {
+    "name": "Сэндвичи",
+    "items": [
+      {
+        "id": 27,
+        "name": "С курой",
+        "price": 195,
+        "portion": "220 г",
+        "description": "Хрустящий багет, кура, помидор, лист салата, фирменный соус.",
+        "image": "dish-27",
+        "category": "Сэндвичи",
+        "weight": "220 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-27"
+      },
+      {
+        "id": 28,
+        "name": "С курой и сыром",
+        "price": 220,
+        "portion": "240 г",
+        "description": "Хрустящий багет, кура, сыр, помидор, фирменный соус.",
+        "image": "dish-28",
+        "category": "Сэндвичи",
+        "weight": "240 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-28"
+      }
+    ]
+  },
+  {
+    "name": "Хот-доги",
+    "items": [
+      {
+        "id": 18,
+        "name": "Датский",
+        "price": 240,
+        "portion": "240 г",
+        "description": "Хрустящий багет, охотничья колбаска, помидор, маринованный огурчик, лук фри, кетчуп, горчица.",
+        "image": "hotdog",
+        "category": "Хот-доги",
+        "weight": "240 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-18"
+      },
+      {
+        "id": 19,
+        "name": "Сырный",
+        "price": 275,
+        "portion": "260 г",
+        "description": "Хрустящий багет, сыр, охотничья колбаска, помидор, маринованный огурчик, лук фри, кетчуп, горчица.",
+        "image": "hotdog",
+        "category": "Хот-доги",
+        "weight": "260 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-19"
+      },
+      {
+        "id": 20,
+        "name": "Барбекю",
+        "price": 285,
+        "portion": "260 г",
+        "description": "Хрустящий багет, бекон, охотничья колбаска, помидор, маринованный огурчик, лук фри, барбекю, горчица.",
+        "image": "hotdog",
+        "category": "Хот-доги",
+        "weight": "260 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-20"
+      },
+      {
+        "id": 21,
+        "name": "Острый",
+        "price": 240,
+        "portion": "260 г",
+        "description": "Хрустящий багет, перец, охотничья колбаска, помидор, маринованный огурчик, лук фри, сальса, горчица.",
+        "image": "hotdog",
+        "category": "Хот-доги",
+        "weight": "260 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-21"
+      }
+    ]
+  },
+  {
+    "name": "Шаурдоги",
+    "items": [
+      {
+        "id": 22,
+        "name": "Шаурдог",
+        "price": 270,
+        "portion": "380 г",
+        "description": "Лаваш, охотничья колбаска, капуста, свежий огурец, помидор, чесночный и горчичный соусы.",
+        "image": null,
+        "category": "Шаурдоги",
+        "weight": "380 г",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 23,
+        "name": "Шаурдог с сыром",
+        "price": 310,
+        "portion": "380 г",
+        "description": "Лаваш, охотничья колбаска, капуста, свежий огурец, помидор, сыр, чесночный и горчичный соусы.",
+        "image": null,
+        "category": "Шаурдоги",
+        "weight": "380 г",
+        "availability": true,
+        "variants": []
+      }
+    ]
+  },
+  {
+    "name": "Донеры",
+    "items": [
+      {
+        "id": 24,
+        "name": "Кура с картофелем фри",
+        "price": 360,
+        "portion": "400 г",
+        "description": "Чесночный соус, помидор, маринованный огурчик.",
+        "image": "sandwich",
+        "category": "Донеры",
+        "weight": "400 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-24"
+      },
+      {
+        "id": 25,
+        "name": "Кура с сыром",
+        "price": 370,
+        "portion": "400 г",
+        "description": "Чесночный соус, помидор, маринованный огурчик.",
+        "image": "sandwich",
+        "category": "Донеры",
+        "weight": "400 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-25"
+      },
+      {
+        "id": 26,
+        "name": "С говядиной и сыром",
+        "price": 440,
+        "portion": "400 г",
+        "description": "Чесночный и BBQ соусы, помидор, лук фри, маринованный огурчик.",
+        "image": "sandwich",
+        "category": "Донеры",
+        "weight": "400 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-26"
+      }
+    ]
+  },
+  {
+    "name": "Лапша WOK и паста",
+    "items": [
+      {
+        "id": 29,
+        "name": "Лапша WOK с курой",
+        "price": 330,
+        "portion": "360 г",
+        "description": "Удон, филе грудки, цукини, сладкий перец, кунжут, стручковая фасоль, фирменный соус, терияки.",
+        "image": "wok",
+        "category": "Лапша WOK и паста",
+        "weight": "360 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-29"
+      },
+      {
+        "id": 30,
+        "name": "Лапша WOK с креветкой",
+        "price": 380,
+        "portion": "350 г",
+        "description": "Удон, креветка в панировке, цукини, сладкий перец, кунжут, стручковая фасоль, фирменный соус, терияки.",
+        "image": "wok2",
+        "category": "Лапша WOK и паста",
+        "weight": "350 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-30"
+      },
+      {
+        "id": 31,
+        "name": "Паста Карбонара",
+        "price": 320,
+        "portion": "290 г",
+        "description": "Удон, бекон, сливки, сыр, чёрный молотый перец, прованские травы.",
+        "image": "pasta",
+        "category": "Лапша WOK и паста",
+        "weight": "290 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-31"
+      },
+      {
+        "id": 32,
+        "name": "Паста с креветками",
+        "price": 390,
+        "portion": "280 г",
+        "description": "",
+        "image": "shrimp",
+        "category": "Лапша WOK и паста",
+        "weight": "280 г",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-32"
+      }
+    ]
+  },
+  {
+    "name": "Закуски",
+    "items": [
+      {
+        "id": 33,
+        "name": "Картофель фри",
+        "price": 130,
+        "portion": "100 г",
+        "description": "",
+        "image": "fries",
+        "category": "Закуски",
+        "weight": "100 г",
+        "availability": true,
+        "variants": [
+          {
+            "id": 33,
+            "label": "M",
+            "price": 130,
+            "weight": "100 г"
+          },
+          {
+            "id": 34,
+            "label": "L",
+            "price": 170,
+            "weight": "150 г"
+          }
+        ]
+      },
+      {
+        "id": 35,
+        "name": "Стрипсы",
+        "price": 140,
+        "portion": "3 шт.",
+        "description": "",
+        "image": "tenders",
+        "category": "Закуски",
+        "weight": "3 шт.",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 36,
+        "name": "Картофельные дольки",
+        "price": 150,
+        "portion": "100 г",
+        "description": "",
+        "image": null,
+        "category": "Закуски",
+        "weight": "100 г",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 37,
+        "name": "Луковые кольца",
+        "price": 150,
+        "portion": "8 шт.",
+        "description": "",
+        "image": "rings",
+        "category": "Закуски",
+        "weight": "8 шт.",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 38,
+        "name": "Сырные палочки",
+        "price": 165,
+        "portion": "4 шт.",
+        "description": "",
+        "image": "cheesesticks",
+        "category": "Закуски",
+        "weight": "4 шт.",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 39,
+        "name": "Крылья",
+        "price": 180,
+        "portion": "3 шт.",
+        "description": "Один соус на выбор бесплатно.",
+        "image": "wings",
+        "category": "Закуски",
+        "weight": "3 шт.",
+        "availability": true,
+        "variants": [
+          {
+            "id": 39,
+            "label": "3 шт.",
+            "price": 180,
+            "weight": "3 шт."
+          },
+          {
+            "id": 40,
+            "label": "6 шт.",
+            "price": 340,
+            "weight": "6 шт."
+          },
+          {
+            "id": 41,
+            "label": "9 шт.",
+            "price": 490,
+            "weight": "9 шт."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Наборы",
+    "items": [
+      {
+        "id": 42,
+        "name": "Всего понемногу",
+        "price": 395,
+        "portion": "",
+        "description": "Сырные палочки 2 шт., стрипсы 2 шт., луковые кольца 2 шт., крылья 2 шт., картофель фри. Один соус на выбор бесплатно.",
+        "image": "dish-42",
+        "category": "Наборы",
+        "weight": "",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-42"
+      },
+      {
+        "id": 43,
+        "name": "Кура Box",
+        "price": 395,
+        "portion": "",
+        "description": "Стрипсы 3 шт., крылья 3 шт., картофель фри. Один соус на выбор бесплатно.",
+        "image": "dish-43",
+        "category": "Наборы",
+        "weight": "",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-43"
+      },
+      {
+        "id": 44,
+        "name": "Крылья Box",
+        "price": 375,
+        "portion": "",
+        "description": "Крылья 5 шт., картофель фри. Один соус на выбор бесплатно.",
+        "image": "dish-44",
+        "category": "Наборы",
+        "weight": "",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-44"
+      },
+      {
+        "id": 45,
+        "name": "Сырный Box",
+        "price": 320,
+        "portion": "",
+        "description": "Сырные палочки 6 шт., картофель фри. Один соус на выбор бесплатно.",
+        "image": "dish-45",
+        "category": "Наборы",
+        "weight": "",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-45"
+      },
+      {
+        "id": 46,
+        "name": "Стрипсы Box",
+        "price": 300,
+        "portion": "",
+        "description": "Стрипсы 5 шт., картофель фри. Один соус на выбор бесплатно.",
+        "image": "dish-46",
+        "category": "Наборы",
+        "weight": "",
+        "availability": true,
+        "variants": [],
+        "referenceImage": "menu-46"
+      }
+    ]
+  },
+  {
+    "name": "Горячие напитки",
+    "items": [
+      {
+        "id": 47,
+        "name": "Капучино",
+        "price": 160,
+        "portion": "170 мл",
+        "description": "",
+        "image": "coffee",
+        "category": "Горячие напитки",
+        "weight": "170 мл",
+        "availability": true,
+        "variants": [
+          {
+            "id": 47,
+            "label": "170 мл",
+            "price": 160,
+            "weight": "170 мл"
+          },
+          {
+            "id": 48,
+            "label": "340 мл",
+            "price": 180,
+            "weight": "340 мл"
+          }
+        ]
+      },
+      {
+        "id": 49,
+        "name": "Латте",
+        "price": 160,
+        "portion": "170 мл",
+        "description": "",
+        "image": "coffee2",
+        "category": "Горячие напитки",
+        "weight": "170 мл",
+        "availability": true,
+        "variants": [
+          {
+            "id": 49,
+            "label": "170 мл",
+            "price": 160,
+            "weight": "170 мл"
+          },
+          {
+            "id": 50,
+            "label": "340 мл",
+            "price": 180,
+            "weight": "340 мл"
+          }
+        ]
+      },
+      {
+        "id": 51,
+        "name": "Американо",
+        "price": 120,
+        "portion": "170 мл",
+        "description": "",
+        "image": null,
+        "category": "Горячие напитки",
+        "weight": "170 мл",
+        "availability": true,
+        "variants": [
+          {
+            "id": 51,
+            "label": "170 мл",
+            "price": 120,
+            "weight": "170 мл"
+          },
+          {
+            "id": 52,
+            "label": "340 мл",
+            "price": 140,
+            "weight": "340 мл"
+          }
+        ]
+      },
+      {
+        "id": 53,
+        "name": "Горячий шоколад",
+        "price": 170,
+        "portion": "340 мл",
+        "description": "",
+        "image": null,
+        "category": "Горячие напитки",
+        "weight": "340 мл",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 54,
+        "name": "Мокачино",
+        "price": 180,
+        "portion": "340 мл",
+        "description": "",
+        "image": null,
+        "category": "Горячие напитки",
+        "weight": "340 мл",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 55,
+        "name": "Чай",
+        "price": 60,
+        "portion": "340 мл",
+        "description": "",
+        "image": null,
+        "category": "Горячие напитки",
+        "weight": "340 мл",
+        "availability": true,
+        "variants": []
+      }
+    ]
+  },
+  {
+    "name": "Дополнительные ингредиенты",
+    "items": [
+      {
+        "id": 57,
+        "name": "Креветка",
+        "price": 50,
+        "portion": "1 шт.",
+        "description": "",
+        "image": null,
+        "category": "Дополнительные ингредиенты",
+        "weight": "1 шт.",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 58,
+        "name": "Бекон",
+        "price": 40,
+        "portion": "",
+        "description": "",
+        "image": null,
+        "category": "Дополнительные ингредиенты",
+        "weight": "",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 59,
+        "name": "Лук",
+        "price": 0,
+        "portion": "",
+        "description": "",
+        "image": null,
+        "category": "Дополнительные ингредиенты",
+        "weight": "",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 61,
+        "name": "Перец",
+        "price": 20,
+        "portion": "",
+        "description": "",
+        "image": null,
+        "category": "Дополнительные ингредиенты",
+        "weight": "",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 62,
+        "name": "Сыр",
+        "price": 30,
+        "portion": "",
+        "description": "",
+        "image": null,
+        "category": "Дополнительные ингредиенты",
+        "weight": "",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 63,
+        "name": "Кура",
+        "price": 70,
+        "portion": "40 г",
+        "description": "",
+        "image": null,
+        "category": "Дополнительные ингредиенты",
+        "weight": "40 г",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 64,
+        "name": "Котлета",
+        "price": 200,
+        "portion": "",
+        "description": "",
+        "image": null,
+        "category": "Дополнительные ингредиенты",
+        "weight": "",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 65,
+        "name": "Лимон",
+        "price": 0,
+        "portion": "",
+        "description": "",
+        "image": null,
+        "category": "Дополнительные ингредиенты",
+        "weight": "",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 66,
+        "name": "Сахар",
+        "price": 0,
+        "portion": "",
+        "description": "",
+        "image": null,
+        "category": "Дополнительные ингредиенты",
+        "weight": "",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 67,
+        "name": "Сиропы",
+        "price": 20,
+        "portion": "",
+        "description": "",
+        "image": null,
+        "category": "Дополнительные ингредиенты",
+        "weight": "",
+        "availability": true,
+        "variants": []
+      }
+    ]
+  },
+  {
+    "name": "Соусы",
+    "items": [
+      {
+        "id": 60,
+        "name": "Кетчуп",
+        "price": 30,
+        "portion": "Порция",
+        "image": null,
+        "category": "Соусы",
+        "description": "Один соус к набору или крыльям бесплатно.",
+        "weight": "Порция",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 68,
+        "name": "Горчичный",
+        "price": 30,
+        "portion": "Порция",
+        "image": null,
+        "category": "Соусы",
+        "description": "Один соус к набору или крыльям бесплатно.",
+        "weight": "Порция",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 69,
+        "name": "Сальса",
+        "price": 30,
+        "portion": "Порция",
+        "image": null,
+        "category": "Соусы",
+        "description": "Один соус к набору или крыльям бесплатно.",
+        "weight": "Порция",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 70,
+        "name": "Чесночный",
+        "price": 30,
+        "portion": "Порция",
+        "image": null,
+        "category": "Соусы",
+        "description": "Один соус к набору или крыльям бесплатно.",
+        "weight": "Порция",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 71,
+        "name": "Сырный",
+        "price": 30,
+        "portion": "Порция",
+        "image": null,
+        "category": "Соусы",
+        "description": "Один соус к набору или крыльям бесплатно.",
+        "weight": "Порция",
+        "availability": true,
+        "variants": []
+      },
+      {
+        "id": 72,
+        "name": "BBQ",
+        "price": 30,
+        "portion": "Порция",
+        "image": null,
+        "category": "Соусы",
+        "description": "Один соус к набору или крыльям бесплатно.",
+        "weight": "Порция",
+        "availability": true,
+        "variants": []
+      }
+    ]
+  }
+]

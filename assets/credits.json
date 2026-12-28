@@ -1,0 +1,152 @@
+{
+  "burger": {
+    "title": "Hamburger (black bg).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hamburger_%28black_bg%29.jpg",
+    "author": "Len Rizzi (photographer, original image), reprocessed by Off-shell",
+    "license": "https://creativecommons.org/publicdomain/mark/1.0/deed.en"
+  },
+  "cheese": {
+    "title": "In-N-Out Burger cheeseburger and fries.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:In-N-Out_Burger_cheeseburger_and_fries.jpg",
+    "author": "Jess Sawrey from Los Angeles, California, USA",
+    "license": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "shawarma": {
+    "title": "Chicken Shawarma (2215717857).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Shawarma_%282215717857%29.jpg",
+    "author": "Charles Haynes from Hobart, Australia",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "shawarma2": {
+    "title": "CHICKEN SHAWARMA.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:CHICKEN_SHAWARMA.jpg",
+    "author": "Salma kyari",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "hotdog": {
+    "title": "Hot Dog (5076302395).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Hot_Dog_%285076302395%29.jpg",
+    "author": "TheCulinaryGeek from Chicago, USA",
+    "license": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "burger2": {
+    "title": "The Giant hamburger, fries and soda - Quick.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:The_Giant_hamburger%2C_fries_and_soda_-_Quick.jpg",
+    "author": "L. W. Yang",
+    "license": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "burger3": {
+    "title": "In-N-Out Burger cheeseburgers, Animal Style fries and standard fries.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:In-N-Out_Burger_cheeseburgers%2C_Animal_Style_fries_and_standard_fries.jpg",
+    "author": "Bobak Ha'Eri",
+    "license": "https://creativecommons.org/licenses/by/3.0"
+  },
+  "burger4": {
+    "title": "DSC 7297 A juicy cheeseburger stacked with lettuce tomato and melted cheese served with a side of crinkle-cut fries on a wooden board at a busy restaurant.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC_7297_A_juicy_cheeseburger_stacked_with_lettuce_tomato_and_melted_cheese_served_with_a_side_of_crinkle-cut_fries_on_a_wooden_board_at_a_busy_restaurant.jpg",
+    "author": "PattayaPatrol",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "fries": {
+    "title": "French Fries.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:French_Fries.JPG",
+    "author": "StockSnap",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "pasta": {
+    "title": "Spaghetti Carbonara with Japanese Raw Egg.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_Carbonara_with_Japanese_Raw_Egg.jpg",
+    "author": "Andy Li",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "pasta2": {
+    "title": "Spaghetti carbonara - Trishhhh.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Spaghetti_carbonara_-_Trishhhh.jpg",
+    "author": "Trishhhh",
+    "license": "https://creativecommons.org/licenses/by/2.0"
+  },
+  "coffee": {
+    "title": "Cappuccino big.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappuccino_big.jpg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Bouncey2k (загрузчик; автор не указан на странице файла)"
+  },
+  "coffee2": {
+    "title": "Cappuccino (36491866).jpeg",
+    "source": "https://commons.wikimedia.org/wiki/File:Cappuccino_%2836491866%29.jpeg",
+    "license": "https://creativecommons.org/licenses/by-sa/3.0",
+    "author": "Artur Batmanishvili"
+  },
+  "nuggets": {
+    "title": "Chicken nuggets on a plate.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_nuggets_on_a_plate.jpg",
+    "author": "Jiafei Slay Queen",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "wings": {
+    "title": "Chicken wings in a tray.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_wings_in_a_tray.jpg",
+    "author": "Aerous",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "sandwich": {
+    "title": "Chicken Sandwich.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Sandwich.jpg",
+    "author": "Barkave Balusamy",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "tenders": {
+    "title": "Chicken tenders.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_tenders.jpg",
+    "author": "Tom.Allision",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "rings": {
+    "title": "Onion Rings.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Onion_Rings.jpg",
+    "author": "RightCowLeftCoast",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "rings2": {
+    "title": "Onion rings.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Onion_rings.jpg",
+    "author": "The original uploader was LukeSurl at English Wikipedia.",
+    "license": "https://creativecommons.org/licenses/publicdomain"
+  },
+  "prep": {
+    "title": "Liat Portal for Foodie Disorder - Homemade Mini Burger Patties Preparation.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Liat_Portal_for_Foodie_Disorder_-_Homemade_Mini_Burger_Patties_Preparation.jpg",
+    "author": "HaJunkiyada",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  },
+  "wok": {
+    "title": "Chicken Chow Mein.JPG",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Chow_Mein.JPG",
+    "author": "Miansari66",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "wok2": {
+    "title": "Chicken Chow Mein (2411270286).jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_Chow_Mein_%282411270286%29.jpg",
+    "author": "Mack Male from Edmonton, AB, Canada",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "shrimp": {
+    "title": "Shrimp Pasta.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Shrimp_Pasta.jpg",
+    "author": "Punker1999",
+    "license": "https://creativecommons.org/publicdomain/zero/1.0/deed.en"
+  },
+  "cheesesticks": {
+    "title": "Mozzarella sticks.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Mozzarella_sticks.jpg",
+    "author": "travel oriented",
+    "license": "https://creativecommons.org/licenses/by-sa/2.0"
+  },
+  "chickenfries": {
+    "title": "Chicken and fries.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:Chicken_and_fries.jpg",
+    "author": "E4024",
+    "license": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+}
