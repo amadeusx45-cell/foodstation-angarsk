@@ -10,11 +10,11 @@ out.mkdir(exist_ok=True)
 
 html = (root / "index.html").read_text(encoding="utf-8-sig")
 html = html.replace('"/', '"./')
-html = html.replace('<script src="./app.js" defer>', '<script>window.FOODSTATION_DEMO = true;</script>\n  <script src="./app.js" defer>')
+html = html.replace('<script src="./app.js?v=20261228-7" defer>', '<script>window.FOODSTATION_DEMO = true;</script>\n  <script src="./app.js?v=20261228-7" defer>')
 (out / "index.html").write_text(html, encoding="utf-8")
 for name in ("app.js", "sky.js", "styles.css"):
     content = (root / name).read_text(encoding="utf-8-sig")
-    content = content.replace("/assets/", "./assets/").replace("'/menu.json'", "'./menu.json'")
+    content = content.replace("/assets/", "./assets/").replace("'/menu.json", "'./menu.json")
     (out / name).write_text(content, encoding="utf-8")
 for name in ("menu.json", "assets/credits.json", "assets/favicon.svg"):
     target = out / name

@@ -276,7 +276,7 @@ async function init() {
       $('order-form').before(notice);
     }
   try {
-    const response = await fetch('/menu.json');
+    const response = await fetch('/menu.json?v=20261228-7', {cache:'no-store'});
     if (!response.ok) throw new Error();
     menu = await response.json(); renderCategories(); renderProducts(); renderCart();
   } catch { $('products').textContent = 'Меню недоступно. Запустите сайт через сервер и обновите страницу.'; }
