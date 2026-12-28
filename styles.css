@@ -196,3 +196,10 @@ body{background:linear-gradient(#08090c33,#08090c44),url('/assets/food/night-sky
 @media(max-width:580px){.gallery-grid{columns:2;column-gap:10px}.gallery-item{margin-bottom:10px}}
 .product-image.burger-photo{background:#100e10}
 .product-image.burger-photo img{object-fit:contain}
+
+/* Floating cheeseburger, isolated from its original serving board. */
+.hero-art .burger-hover{width:min(94%,530px);aspect-ratio:925/775;animation:levitate 4.5s ease-in-out infinite;perspective:none}
+.hero-art .hero-burger-photo{object-fit:contain;filter:drop-shadow(0 18px 17px #0008)}
+.hero-art::after{display:none}
+@media(max-width:760px){.hero-art .burger-hover{width:min(84%,380px)}}
+@media(prefers-reduced-motion:reduce){.hero-art .burger-hover{animation:none}}

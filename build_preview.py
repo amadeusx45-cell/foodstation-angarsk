@@ -23,7 +23,7 @@ for name in ("menu.json", "assets/credits.json", "assets/favicon.svg"):
 
 menu = json.loads((root / "menu.json").read_text(encoding="utf-8-sig"))
 names = {item["image"] + ".jpg" for group in menu for item in group["items"] if item.get("image")}
-names.update(("night-sky.jpg", "burger-cutout-bright.png"))
+names.update(("night-sky.jpg", "burger-cutout-bright.png", "hero-cheeseburger-cutout.png"))
 for i in range(1, 22):
     suffix = "-bright" if i in (1, 6, 7, 8) else ""
     names.add(f"gallery-photo-{i:02d}{suffix}.png")
