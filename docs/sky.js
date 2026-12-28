@@ -27,7 +27,7 @@
       const travelX = (height + 90) * m.drift;
       const x = x0 * (width + travelX) - travelX + travelX * p;
       const y = -45 + p * (height + 90);
-      const alpha = Math.min(1, p * 7, (1 - p) * 6);
+      const alpha = Math.min(1, p * 7, (1 - p) * 6) * .48;
       const length = Math.min(width < 600 ? 190 : 360, height * .30) * m.size;
       const direction = Math.atan2(1, m.drift);
       const dx = Math.cos(direction) * length, dy = Math.sin(direction) * length;
@@ -41,12 +41,12 @@
       ctx.save();
       ctx.lineCap = 'round'; ctx.strokeStyle = trail;
       ctx.beginPath(); ctx.moveTo(tx, ty); ctx.quadraticCurveTo(cx, cy, x, y);
-      for (const thickness of [9, 4, 1.5]) {
-        ctx.globalAlpha = thickness === 9 ? .20 : thickness === 4 ? .48 : 1;
+      for (const thickness of [5, 2, .8]) {
+        ctx.globalAlpha = thickness === 5 ? .16 : thickness === 2 ? .38 : 1;
         ctx.lineWidth = thickness * m.size; ctx.stroke();
       }
       ctx.globalAlpha = 1;
-      const radius = 10 * m.size;
+      const radius = 6 * m.size;
       const halo = ctx.createRadialGradient(x, y, 0, x, y, radius);
       halo.addColorStop(0, 'rgba(255,255,235,' + alpha + ')');
       halo.addColorStop(.18, 'rgba(255,234,188,' + alpha * .9 + ')');
@@ -54,12 +54,12 @@
       halo.addColorStop(1, 'rgba(110,160,255,0)');
       ctx.fillStyle = halo; ctx.beginPath(); ctx.arc(x, y, radius, 0, Math.PI * 2); ctx.fill();
       // Small embers along the fading curved tail.
-      for (let j = 1; j <= 5; j++) {
+      for (let j = 1; j <= 3; j++) {
         const q = j / 7, u = 1 - q;
         const sx = u*u*x + 2*u*q*cx + q*q*tx + Math.sin(t * 2 + j * 5 + i) * 3 * q;
         const sy = u*u*y + 2*u*q*cy + q*q*ty;
         ctx.fillStyle = 'rgba(190,215,255,' + alpha * (1-q) * .55 + ')';
-        ctx.beginPath(); ctx.arc(sx, sy, (1-q) * 1.4 * m.size, 0, Math.PI * 2); ctx.fill();
+        ctx.beginPath(); ctx.arc(sx, sy, (1-q) * .8 * m.size, 0, Math.PI * 2); ctx.fill();
       }
       ctx.restore();
     }
